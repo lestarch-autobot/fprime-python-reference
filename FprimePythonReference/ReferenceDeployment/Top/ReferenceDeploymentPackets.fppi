@@ -35,6 +35,8 @@ telemetry packets ReferenceDeploymentPackets {
     ReferenceDeployment.cmdSeq.CS_Errors
     ComCcsds.commsBufferManager.NoBuffs
     ComCcsds.commsBufferManager.EmptyBuffs
+    ComCcsds.apidSequenceValidator.MismatchCount
+    ComCcsds.apidSequenceValidator.ReportingEnabled
 
     ReferenceDeployment.rateGroup1.RgCycleSlips
     ReferenceDeployment.rateGroup2.RgCycleSlips
